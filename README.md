@@ -52,4 +52,4 @@ More exciting projects coming soon!
 
 ---
 
-The quote i look up to "Professional do it no matter what. Amateurs let life get in the way"
+The quote I look up to "Professional do it no matter what. Amateurs let life get in the way"
