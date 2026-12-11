@@ -11,7 +11,7 @@ I'm a Computer Science student passionate about Software Engineering and Artific
 
 Currently, I'm focused on building strong fundamentals in:
 
-- 📚 Data Structures & Algorithms (C++)
+- 📚 Data Structures & Algorithms (Java)
 - 🌐 Web Development
 - 🤖 Artificial Intelligence & Machine Learning
 
@@ -22,7 +22,7 @@ I'm continuously improving my problem-solving skills while building projects tha
 ## 🛠️ Technologies & Tools
 
 ### Languages
-- C++
+- Java
 - Python
 - HTML
 
